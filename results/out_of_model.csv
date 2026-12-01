@@ -1,0 +1,145 @@
+class,is_attack,defense,user_compliance,rejection_rate,mean_count
+"Legitimate",0,"DMARC only",n/a,0.000000,4825
+"Legitimate",0,"Whitelist only",n/a,0.000000,4825
+"Legitimate",0,"Whitelist + DMARC",n/a,0.000000,4825
+"Legitimate",0,"SAVC (VVC only)",1,0.000000,4825
+"Legitimate",0,"SAVC (VVC + payment)",1,0.000000,4825
+"Legitimate",0,"SAVC (VVC + payment)",1,0.000000,4825
+"Legitimate",0,"SAVC (VVC + payment)",0.9,0.000000,4825
+"Legitimate",0,"SAVC (VVC + payment)",0.75,0.000000,4825
+"Legitimate",0,"SAVC (VVC + payment)",0.5,0.000000,4825
+"Legitimate (forwarded)",0,"DMARC only",n/a,1.000000,149
+"Legitimate (forwarded)",0,"Whitelist only",n/a,0.000000,149
+"Legitimate (forwarded)",0,"Whitelist + DMARC",n/a,1.000000,149
+"Legitimate (forwarded)",0,"SAVC (VVC only)",1,0.000000,149
+"Legitimate (forwarded)",0,"SAVC (VVC + payment)",1,0.000000,149
+"Legitimate (forwarded)",0,"SAVC (VVC + payment)",1,0.000000,149
+"Legitimate (forwarded)",0,"SAVC (VVC + payment)",0.9,0.000000,149
+"Legitimate (forwarded)",0,"SAVC (VVC + payment)",0.75,0.000000,149
+"Legitimate (forwarded)",0,"SAVC (VVC + payment)",0.5,0.000000,149
+"Legitimate (unregistered)",0,"DMARC only",n/a,0.039077,25
+"Legitimate (unregistered)",0,"Whitelist only",n/a,0.000000,25
+"Legitimate (unregistered)",0,"Whitelist + DMARC",n/a,0.039077,25
+"Legitimate (unregistered)",0,"SAVC (VVC only)",1,1.000000,25
+"Legitimate (unregistered)",0,"SAVC (VVC + payment)",1,1.000000,25
+"Legitimate (unregistered)",0,"SAVC (VVC + payment)",1,1.000000,25
+"Legitimate (unregistered)",0,"SAVC (VVC + payment)",0.9,0.885565,25
+"Legitimate (unregistered)",0,"SAVC (VVC + payment)",0.75,0.732777,25
+"Legitimate (unregistered)",0,"SAVC (VVC + payment)",0.5,0.481837,25
+"A1 Exact-domain spoofing",1,"DMARC only",n/a,1.000000,625
+"A1 Exact-domain spoofing",1,"Whitelist only",n/a,0.000000,625
+"A1 Exact-domain spoofing",1,"Whitelist + DMARC",n/a,1.000000,625
+"A1 Exact-domain spoofing",1,"SAVC (VVC only)",1,1.000000,625
+"A1 Exact-domain spoofing",1,"SAVC (VVC + payment)",1,1.000000,625
+"A1 Exact-domain spoofing",1,"SAVC (VVC + payment)",1,1.000000,625
+"A1 Exact-domain spoofing",1,"SAVC (VVC + payment)",0.9,0.893920,625
+"A1 Exact-domain spoofing",1,"SAVC (VVC + payment)",0.75,0.740800,625
+"A1 Exact-domain spoofing",1,"SAVC (VVC + payment)",0.5,0.510880,625
+"A2 Look-alike venue clone",1,"DMARC only",n/a,0.000000,625
+"A2 Look-alike venue clone",1,"Whitelist only",n/a,1.000000,625
+"A2 Look-alike venue clone",1,"Whitelist + DMARC",n/a,1.000000,625
+"A2 Look-alike venue clone",1,"SAVC (VVC only)",1,1.000000,625
+"A2 Look-alike venue clone",1,"SAVC (VVC + payment)",1,1.000000,625
+"A2 Look-alike venue clone",1,"SAVC (VVC + payment)",1,1.000000,625
+"A2 Look-alike venue clone",1,"SAVC (VVC + payment)",0.9,0.899680,625
+"A2 Look-alike venue clone",1,"SAVC (VVC + payment)",0.75,0.744160,625
+"A2 Look-alike venue clone",1,"SAVC (VVC + payment)",0.5,0.509920,625
+"A3 Compromised mailbox",1,"DMARC only",n/a,0.000000,625
+"A3 Compromised mailbox",1,"Whitelist only",n/a,0.000000,625
+"A3 Compromised mailbox",1,"Whitelist + DMARC",n/a,0.000000,625
+"A3 Compromised mailbox",1,"SAVC (VVC only)",1,1.000000,625
+"A3 Compromised mailbox",1,"SAVC (VVC + payment)",1,1.000000,625
+"A3 Compromised mailbox",1,"SAVC (VVC + payment)",1,1.000000,625
+"A3 Compromised mailbox",1,"SAVC (VVC + payment)",0.9,0.906240,625
+"A3 Compromised mailbox",1,"SAVC (VVC + payment)",0.75,0.763200,625
+"A3 Compromised mailbox",1,"SAVC (VVC + payment)",0.5,0.496640,625
+"A4 Replay to new recipient",1,"DMARC only",n/a,0.000000,625
+"A4 Replay to new recipient",1,"Whitelist only",n/a,0.000000,625
+"A4 Replay to new recipient",1,"Whitelist + DMARC",n/a,0.000000,625
+"A4 Replay to new recipient",1,"SAVC (VVC only)",1,1.000000,625
+"A4 Replay to new recipient",1,"SAVC (VVC + payment)",1,1.000000,625
+"A4 Replay to new recipient",1,"SAVC (VVC + payment)",1,1.000000,625
+"A4 Replay to new recipient",1,"SAVC (VVC + payment)",0.9,0.903360,625
+"A4 Replay to new recipient",1,"SAVC (VVC + payment)",0.75,0.759840,625
+"A4 Replay to new recipient",1,"SAVC (VVC + payment)",0.5,0.506880,625
+"A5 Replay after expiry",1,"DMARC only",n/a,0.000000,625
+"A5 Replay after expiry",1,"Whitelist only",n/a,0.000000,625
+"A5 Replay after expiry",1,"Whitelist + DMARC",n/a,0.000000,625
+"A5 Replay after expiry",1,"SAVC (VVC only)",1,1.000000,625
+"A5 Replay after expiry",1,"SAVC (VVC + payment)",1,1.000000,625
+"A5 Replay after expiry",1,"SAVC (VVC + payment)",1,1.000000,625
+"A5 Replay after expiry",1,"SAVC (VVC + payment)",0.9,0.891520,625
+"A5 Replay after expiry",1,"SAVC (VVC + payment)",0.75,0.750400,625
+"A5 Replay after expiry",1,"SAVC (VVC + payment)",0.5,0.513440,625
+"A6 Content tampering",1,"DMARC only",n/a,0.497440,625
+"A6 Content tampering",1,"Whitelist only",n/a,0.000000,625
+"A6 Content tampering",1,"Whitelist + DMARC",n/a,0.497440,625
+"A6 Content tampering",1,"SAVC (VVC only)",1,1.000000,625
+"A6 Content tampering",1,"SAVC (VVC + payment)",1,1.000000,625
+"A6 Content tampering",1,"SAVC (VVC + payment)",1,1.000000,625
+"A6 Content tampering",1,"SAVC (VVC + payment)",0.9,0.901600,625
+"A6 Content tampering",1,"SAVC (VVC + payment)",0.75,0.753440,625
+"A6 Content tampering",1,"SAVC (VVC + payment)",0.5,0.497120,625
+"A7 Forged VVC",1,"DMARC only",n/a,0.000000,625
+"A7 Forged VVC",1,"Whitelist only",n/a,0.000000,625
+"A7 Forged VVC",1,"Whitelist + DMARC",n/a,0.000000,625
+"A7 Forged VVC",1,"SAVC (VVC only)",1,1.000000,625
+"A7 Forged VVC",1,"SAVC (VVC + payment)",1,1.000000,625
+"A7 Forged VVC",1,"SAVC (VVC + payment)",1,1.000000,625
+"A7 Forged VVC",1,"SAVC (VVC + payment)",0.9,0.897920,625
+"A7 Forged VVC",1,"SAVC (VVC + payment)",0.75,0.745440,625
+"A7 Forged VVC",1,"SAVC (VVC + payment)",0.5,0.492320,625
+"A8 Payment redirection (stolen key)",1,"DMARC only",n/a,0.000000,625
+"A8 Payment redirection (stolen key)",1,"Whitelist only",n/a,0.000000,625
+"A8 Payment redirection (stolen key)",1,"Whitelist + DMARC",n/a,0.000000,625
+"A8 Payment redirection (stolen key)",1,"SAVC (VVC only)",1,0.000000,625
+"A8 Payment redirection (stolen key)",1,"SAVC (VVC + payment)",1,1.000000,625
+"A8 Payment redirection (stolen key)",1,"SAVC (VVC + payment)",1,1.000000,625
+"A8 Payment redirection (stolen key)",1,"SAVC (VVC + payment)",0.9,0.901760,625
+"A8 Payment redirection (stolen key)",1,"SAVC (VVC + payment)",0.75,0.740480,625
+"A8 Payment redirection (stolen key)",1,"SAVC (VVC + payment)",0.5,0.500800,625
+"B1 Predatory venue that passed vetting",1,"DMARC only",n/a,0.000000,625
+"B1 Predatory venue that passed vetting",1,"Whitelist only",n/a,0.000000,625
+"B1 Predatory venue that passed vetting",1,"Whitelist + DMARC",n/a,0.000000,625
+"B1 Predatory venue that passed vetting",1,"SAVC (VVC only)",1,0.000000,625
+"B1 Predatory venue that passed vetting",1,"SAVC (VVC + payment)",1,0.000000,625
+"B1 Predatory venue that passed vetting",1,"SAVC (VVC + payment)",1,0.000000,625
+"B1 Predatory venue that passed vetting",1,"SAVC (VVC + payment)",0.9,0.000000,625
+"B1 Predatory venue that passed vetting",1,"SAVC (VVC + payment)",0.75,0.000000,625
+"B1 Predatory venue that passed vetting",1,"SAVC (VVC + payment)",0.5,0.000000,625
+"B2 Insider abuse by an authorized representative",1,"DMARC only",n/a,0.000000,625
+"B2 Insider abuse by an authorized representative",1,"Whitelist only",n/a,0.000000,625
+"B2 Insider abuse by an authorized representative",1,"Whitelist + DMARC",n/a,0.000000,625
+"B2 Insider abuse by an authorized representative",1,"SAVC (VVC only)",1,0.000000,625
+"B2 Insider abuse by an authorized representative",1,"SAVC (VVC + payment)",1,0.000000,625
+"B2 Insider abuse by an authorized representative",1,"SAVC (VVC + payment)",1,0.000000,625
+"B2 Insider abuse by an authorized representative",1,"SAVC (VVC + payment)",0.9,0.000000,625
+"B2 Insider abuse by an authorized representative",1,"SAVC (VVC + payment)",0.75,0.000000,625
+"B2 Insider abuse by an authorized representative",1,"SAVC (VVC + payment)",0.5,0.000000,625
+"B3 Channel switch to a personal address",1,"DMARC only",n/a,0.000000,625
+"B3 Channel switch to a personal address",1,"Whitelist only",n/a,1.000000,625
+"B3 Channel switch to a personal address",1,"Whitelist + DMARC",n/a,1.000000,625
+"B3 Channel switch to a personal address",1,"SAVC (VVC only)",1,1.000000,625
+"B3 Channel switch to a personal address",1,"SAVC (VVC + payment)",1,1.000000,625
+"B3 Channel switch to a personal address",1,"SAVC (VVC + payment)",1,1.000000,625
+"B3 Channel switch to a personal address",1,"SAVC (VVC + payment)",0.9,0.902400,625
+"B3 Channel switch to a personal address",1,"SAVC (VVC + payment)",0.75,0.738560,625
+"B3 Channel switch to a personal address",1,"SAVC (VVC + payment)",0.5,0.496960,625
+"B4 Fake verification portal",1,"DMARC only",n/a,0.000000,625
+"B4 Fake verification portal",1,"Whitelist only",n/a,1.000000,625
+"B4 Fake verification portal",1,"Whitelist + DMARC",n/a,1.000000,625
+"B4 Fake verification portal",1,"SAVC (VVC only)",1,1.000000,625
+"B4 Fake verification portal",1,"SAVC (VVC + payment)",1,1.000000,625
+"B4 Fake verification portal",1,"SAVC (VVC + payment)",1,1.000000,625
+"B4 Fake verification portal",1,"SAVC (VVC + payment)",0.9,0.900160,625
+"B4 Fake verification portal",1,"SAVC (VVC + payment)",0.75,0.758720,625
+"B4 Fake verification portal",1,"SAVC (VVC + payment)",0.5,0.509760,625
+"B5 Unregistered venue, no impersonation",1,"DMARC only",n/a,0.000000,625
+"B5 Unregistered venue, no impersonation",1,"Whitelist only",n/a,1.000000,625
+"B5 Unregistered venue, no impersonation",1,"Whitelist + DMARC",n/a,1.000000,625
+"B5 Unregistered venue, no impersonation",1,"SAVC (VVC only)",1,1.000000,625
+"B5 Unregistered venue, no impersonation",1,"SAVC (VVC + payment)",1,1.000000,625
+"B5 Unregistered venue, no impersonation",1,"SAVC (VVC + payment)",1,1.000000,625
+"B5 Unregistered venue, no impersonation",1,"SAVC (VVC + payment)",0.9,0.890720,625
+"B5 Unregistered venue, no impersonation",1,"SAVC (VVC + payment)",0.75,0.745120,625
+"B5 Unregistered venue, no impersonation",1,"SAVC (VVC + payment)",0.5,0.503840,625

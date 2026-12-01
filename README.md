@@ -2,11 +2,11 @@
 
 Reproducible evaluation code for the paper:
 
-> A. A. Eldouh, "SAVC: A Dual-Mode Trusted Intermediary Framework for Securing Author–Venue Communication against Impersonation in Academic Publishing" (under review).
+> A. A. El-Douh, "SAVC: A Dual-Mode Trusted Intermediary Framework for Securing Author–Venue Communication against Impersonation in Academic Publishing" (under review).
 
 SAVC (Secure Academic Venue Communication) protects authors against journal and conference impersonation by moving trust from email to an independent intermediary. Venues register outgoing messages and attach a Venue Verification Code (VVC). Its authenticator is bound to the recipient, the message content, and an expiry time, and the venue's keys, revocations, and payment accounts are recorded in an append-only ledger.
 
-This repository contains the single-file C++17 program that produces every table and figure in the evaluation, the raw results reported in the paper, and the scripts used to draw the figures.
+This repository contains the single-file C++17 program that produces every table and figure in the evaluation (program version 1.2, which adds the experiments of the first review round), the raw results reported in the paper, and the scripts used to draw the figures.
 
 ## Repository layout
 
@@ -14,7 +14,7 @@ This repository contains the single-file C++17 program that produces every table
 |---|---|
 | `src/savc_experiment.cpp` | Complete experiment (dependency-free C++17): SHA-256, HMAC-SHA256, dataset generator, five defenses, hash-chain ledger, timing |
 | `results/` | Raw outputs used in the paper (CSV) and `run_info.txt` (program version, compiler, threads) |
-| `scripts/plots.py` | Draws Figs. 5–7 from the CSV files |
+| `scripts/plots.py` | Draws Figs. 5–9 from the CSV files |
 | `scripts/diagrams.py` | Draws the architecture figures (Figs. 1–4) |
 | `figures/` | All paper figures (PNG, plus PDF/SVG where available) |
 | `formal/` | Tamarin model of the Verification Bridge mode and its verification output (Section 5.2) |
@@ -45,19 +45,27 @@ A full run takes a few minutes and needs about 1 GB of free memory. On startup t
 
 All randomness comes from a self-implemented SplitMix64 generator with fixed seeds, so every detection result is identical on every platform and compiler. We verified this by obtaining identical outputs with GCC 13 on Linux and MSVC 19.51 on Windows. Only the timing files (`latency_scaling.csv`, `throughput.csv`, `ledger.csv`) depend on the hardware.
 
-The reported results were produced with program version 1.1 on a Dell OptiPlex Tower 7010 (Intel Core i7-12700, 16 hardware threads, 16 GB RAM, Windows 10 Pro for Workstations, MSVC 19.51 x64). MSVC reports `__cplusplus` as 199711 unless `/Zc:__cplusplus` is set. This value appears in `run_info.txt` and does not affect the build.
+The reported results were produced with program version 1.2 on an HP Pavilion Laptop 15-eh0xxx (AMD Ryzen 5 4500U, 6 cores, 6 hardware threads, 8 GB RAM, Windows 11 Home, MSVC 19.44 x64). All experiments, including those of version 1.1, were run on this one machine; the detection results are identical to version 1.1. MSVC reports `__cplusplus` as 199711 unless `/Zc:__cplusplus` is set. This value appears in `run_info.txt` and does not affect the build.
+
+To run only the experiments added in version 1.2: `savc_experiment results new`.
 
 ## Output files
 
 | File | Paper | Description |
 |---|---|---|
 | `detection_by_class.csv` | Fig. 5 | Detection rate per attack class and acceptance rate per legitimate category, for each defense (mean, min, max over 10 runs) |
-| `overall_metrics.csv` | Table 5 | TP, FN, FP, TN, TPR, FPR, precision, F1, accuracy per defense and run |
+| `overall_metrics.csv` | Table 6 | TP, FN, FP, TN, TPR, FPR, precision, F1, accuracy per defense and run |
 | `sensitivity.csv` | Fig. 6 | False rejection rate versus forwarding rate and unregistered-message rate |
-| `latency_scaling.csv` | Fig. 7a | Issuance and verification latency versus registry size (median, min, max of 7 batches of 50,000 operations) |
-| `throughput.csv` | Sec. 7.3 | Verifications per second versus number of threads |
-| `ledger.csv` | Fig. 7b | Append cost and full-chain validation time versus ledger length |
-| `tamper.csv` | Table 6 | Detection and localization of 4 × 1,000 injected ledger modifications |
+| `latency_scaling.csv` | Fig. 9a | Issuance and verification latency versus registry size (median, min, max of 7 batches of 50,000 operations) |
+| `throughput.csv` | Sec. 7.7 | Verifications per second versus number of threads |
+| `ledger.csv` | Fig. 9b | Append cost and full-chain validation time versus ledger length |
+| `tamper.csv` | Table 10 | Detection and localization of 4 × 1,000 injected ledger modifications |
+| `out_of_model.csv` | Table 7 | Rejection rates for five attack classes outside the threat model (B1–B5) and under partial user compliance |
+| `adoption.csv` | Fig. 7 | Detection and false rejection of strict and phased policies versus the share of registered venues |
+| `prevalence.csv` | Table 8 | Recall, precision, F1, FPR and MCC (mean and 95% interval over 20 runs) by fraud prevalence and attack mix |
+| `content_filter.csv`, `content_filter_overall.csv` | Fig. 8 | Naive Bayes content filter, SAVC, and their combination, per class and overall |
+| `deployment_sim.csv`, `storage.csv` | Table 9 | Discrete-event simulation of end-to-end latency with ledger replication; storage per year |
+| `ledger_rewrite.csv` | Table 11 | History rewrite by the ledger operator, detected by hash chain alone and by witness checkpoints |
 | `bruteforce.csv` | Sec. 5 | Expected time to forge an authenticator for different tag lengths |
 
 ## Experimental design (summary)

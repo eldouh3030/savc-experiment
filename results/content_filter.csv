@@ -1,0 +1,193 @@
+polished_share,class,is_attack,defense,rejection_rate
+0,"Legitimate",0,"Content filter (naive Bayes)",8.30824e-05
+0,"Legitimate",0,"SAVC (VVC + payment)",0
+0,"Legitimate",0,"Content filter OR SAVC",8.30824e-05
+0,"Legitimate (forwarded)",0,"Content filter (naive Bayes)",0
+0,"Legitimate (forwarded)",0,"SAVC (VVC + payment)",0
+0,"Legitimate (forwarded)",0,"Content filter OR SAVC",0
+0,"Legitimate (unregistered)",0,"Content filter (naive Bayes)",0
+0,"Legitimate (unregistered)",0,"SAVC (VVC + payment)",1
+0,"Legitimate (unregistered)",0,"Content filter OR SAVC",1
+0,"A1 Exact-domain spoofing",1,"Content filter (naive Bayes)",1
+0,"A1 Exact-domain spoofing",1,"SAVC (VVC + payment)",1
+0,"A1 Exact-domain spoofing",1,"Content filter OR SAVC",1
+0,"A2 Look-alike venue clone",1,"Content filter (naive Bayes)",1
+0,"A2 Look-alike venue clone",1,"SAVC (VVC + payment)",1
+0,"A2 Look-alike venue clone",1,"Content filter OR SAVC",1
+0,"A3 Compromised mailbox",1,"Content filter (naive Bayes)",1
+0,"A3 Compromised mailbox",1,"SAVC (VVC + payment)",1
+0,"A3 Compromised mailbox",1,"Content filter OR SAVC",1
+0,"A4 Replay to new recipient",1,"Content filter (naive Bayes)",0
+0,"A4 Replay to new recipient",1,"SAVC (VVC + payment)",1
+0,"A4 Replay to new recipient",1,"Content filter OR SAVC",1
+0,"A5 Replay after expiry",1,"Content filter (naive Bayes)",0
+0,"A5 Replay after expiry",1,"SAVC (VVC + payment)",1
+0,"A5 Replay after expiry",1,"Content filter OR SAVC",1
+0,"A6 Content tampering",1,"Content filter (naive Bayes)",0
+0,"A6 Content tampering",1,"SAVC (VVC + payment)",1
+0,"A6 Content tampering",1,"Content filter OR SAVC",1
+0,"A7 Forged VVC",1,"Content filter (naive Bayes)",1
+0,"A7 Forged VVC",1,"SAVC (VVC + payment)",1
+0,"A7 Forged VVC",1,"Content filter OR SAVC",1
+0,"A8 Payment redirection (stolen key)",1,"Content filter (naive Bayes)",0.99968
+0,"A8 Payment redirection (stolen key)",1,"SAVC (VVC + payment)",1
+0,"A8 Payment redirection (stolen key)",1,"Content filter OR SAVC",1
+0,"B1 Predatory venue that passed vetting",1,"Content filter (naive Bayes)",0.99984
+0,"B1 Predatory venue that passed vetting",1,"SAVC (VVC + payment)",0
+0,"B1 Predatory venue that passed vetting",1,"Content filter OR SAVC",0.99984
+0,"B2 Insider abuse by an authorized representative",1,"Content filter (naive Bayes)",0.00016
+0,"B2 Insider abuse by an authorized representative",1,"SAVC (VVC + payment)",0
+0,"B2 Insider abuse by an authorized representative",1,"Content filter OR SAVC",0.00016
+0,"B3 Channel switch to a personal address",1,"Content filter (naive Bayes)",1
+0,"B3 Channel switch to a personal address",1,"SAVC (VVC + payment)",1
+0,"B3 Channel switch to a personal address",1,"Content filter OR SAVC",1
+0,"B4 Fake verification portal",1,"Content filter (naive Bayes)",1
+0,"B4 Fake verification portal",1,"SAVC (VVC + payment)",1
+0,"B4 Fake verification portal",1,"Content filter OR SAVC",1
+0,"B5 Unregistered venue, no impersonation",1,"Content filter (naive Bayes)",1
+0,"B5 Unregistered venue, no impersonation",1,"SAVC (VVC + payment)",1
+0,"B5 Unregistered venue, no impersonation",1,"Content filter OR SAVC",1
+0.3,"Legitimate",0,"Content filter (naive Bayes)",8.30824e-05
+0.3,"Legitimate",0,"SAVC (VVC + payment)",0
+0.3,"Legitimate",0,"Content filter OR SAVC",8.30824e-05
+0.3,"Legitimate (forwarded)",0,"Content filter (naive Bayes)",0
+0.3,"Legitimate (forwarded)",0,"SAVC (VVC + payment)",0
+0.3,"Legitimate (forwarded)",0,"Content filter OR SAVC",0
+0.3,"Legitimate (unregistered)",0,"Content filter (naive Bayes)",0
+0.3,"Legitimate (unregistered)",0,"SAVC (VVC + payment)",1
+0.3,"Legitimate (unregistered)",0,"Content filter OR SAVC",1
+0.3,"A1 Exact-domain spoofing",1,"Content filter (naive Bayes)",0.70224
+0.3,"A1 Exact-domain spoofing",1,"SAVC (VVC + payment)",1
+0.3,"A1 Exact-domain spoofing",1,"Content filter OR SAVC",1
+0.3,"A2 Look-alike venue clone",1,"Content filter (naive Bayes)",0.69136
+0.3,"A2 Look-alike venue clone",1,"SAVC (VVC + payment)",1
+0.3,"A2 Look-alike venue clone",1,"Content filter OR SAVC",1
+0.3,"A3 Compromised mailbox",1,"Content filter (naive Bayes)",0.7016
+0.3,"A3 Compromised mailbox",1,"SAVC (VVC + payment)",1
+0.3,"A3 Compromised mailbox",1,"Content filter OR SAVC",1
+0.3,"A4 Replay to new recipient",1,"Content filter (naive Bayes)",0
+0.3,"A4 Replay to new recipient",1,"SAVC (VVC + payment)",1
+0.3,"A4 Replay to new recipient",1,"Content filter OR SAVC",1
+0.3,"A5 Replay after expiry",1,"Content filter (naive Bayes)",0
+0.3,"A5 Replay after expiry",1,"SAVC (VVC + payment)",1
+0.3,"A5 Replay after expiry",1,"Content filter OR SAVC",1
+0.3,"A6 Content tampering",1,"Content filter (naive Bayes)",0
+0.3,"A6 Content tampering",1,"SAVC (VVC + payment)",1
+0.3,"A6 Content tampering",1,"Content filter OR SAVC",1
+0.3,"A7 Forged VVC",1,"Content filter (naive Bayes)",0.70096
+0.3,"A7 Forged VVC",1,"SAVC (VVC + payment)",1
+0.3,"A7 Forged VVC",1,"Content filter OR SAVC",1
+0.3,"A8 Payment redirection (stolen key)",1,"Content filter (naive Bayes)",0.70672
+0.3,"A8 Payment redirection (stolen key)",1,"SAVC (VVC + payment)",1
+0.3,"A8 Payment redirection (stolen key)",1,"Content filter OR SAVC",1
+0.3,"B1 Predatory venue that passed vetting",1,"Content filter (naive Bayes)",0.99984
+0.3,"B1 Predatory venue that passed vetting",1,"SAVC (VVC + payment)",0
+0.3,"B1 Predatory venue that passed vetting",1,"Content filter OR SAVC",0.99984
+0.3,"B2 Insider abuse by an authorized representative",1,"Content filter (naive Bayes)",0.00016
+0.3,"B2 Insider abuse by an authorized representative",1,"SAVC (VVC + payment)",0
+0.3,"B2 Insider abuse by an authorized representative",1,"Content filter OR SAVC",0.00016
+0.3,"B3 Channel switch to a personal address",1,"Content filter (naive Bayes)",1
+0.3,"B3 Channel switch to a personal address",1,"SAVC (VVC + payment)",1
+0.3,"B3 Channel switch to a personal address",1,"Content filter OR SAVC",1
+0.3,"B4 Fake verification portal",1,"Content filter (naive Bayes)",0.70512
+0.3,"B4 Fake verification portal",1,"SAVC (VVC + payment)",1
+0.3,"B4 Fake verification portal",1,"Content filter OR SAVC",1
+0.3,"B5 Unregistered venue, no impersonation",1,"Content filter (naive Bayes)",1
+0.3,"B5 Unregistered venue, no impersonation",1,"SAVC (VVC + payment)",1
+0.3,"B5 Unregistered venue, no impersonation",1,"Content filter OR SAVC",1
+0.6,"Legitimate",0,"Content filter (naive Bayes)",8.30824e-05
+0.6,"Legitimate",0,"SAVC (VVC + payment)",0
+0.6,"Legitimate",0,"Content filter OR SAVC",8.30824e-05
+0.6,"Legitimate (forwarded)",0,"Content filter (naive Bayes)",0
+0.6,"Legitimate (forwarded)",0,"SAVC (VVC + payment)",0
+0.6,"Legitimate (forwarded)",0,"Content filter OR SAVC",0
+0.6,"Legitimate (unregistered)",0,"Content filter (naive Bayes)",0
+0.6,"Legitimate (unregistered)",0,"SAVC (VVC + payment)",1
+0.6,"Legitimate (unregistered)",0,"Content filter OR SAVC",1
+0.6,"A1 Exact-domain spoofing",1,"Content filter (naive Bayes)",0.3984
+0.6,"A1 Exact-domain spoofing",1,"SAVC (VVC + payment)",1
+0.6,"A1 Exact-domain spoofing",1,"Content filter OR SAVC",1
+0.6,"A2 Look-alike venue clone",1,"Content filter (naive Bayes)",0.39632
+0.6,"A2 Look-alike venue clone",1,"SAVC (VVC + payment)",1
+0.6,"A2 Look-alike venue clone",1,"Content filter OR SAVC",1
+0.6,"A3 Compromised mailbox",1,"Content filter (naive Bayes)",0.39664
+0.6,"A3 Compromised mailbox",1,"SAVC (VVC + payment)",1
+0.6,"A3 Compromised mailbox",1,"Content filter OR SAVC",1
+0.6,"A4 Replay to new recipient",1,"Content filter (naive Bayes)",0
+0.6,"A4 Replay to new recipient",1,"SAVC (VVC + payment)",1
+0.6,"A4 Replay to new recipient",1,"Content filter OR SAVC",1
+0.6,"A5 Replay after expiry",1,"Content filter (naive Bayes)",0
+0.6,"A5 Replay after expiry",1,"SAVC (VVC + payment)",1
+0.6,"A5 Replay after expiry",1,"Content filter OR SAVC",1
+0.6,"A6 Content tampering",1,"Content filter (naive Bayes)",0
+0.6,"A6 Content tampering",1,"SAVC (VVC + payment)",1
+0.6,"A6 Content tampering",1,"Content filter OR SAVC",1
+0.6,"A7 Forged VVC",1,"Content filter (naive Bayes)",0.39616
+0.6,"A7 Forged VVC",1,"SAVC (VVC + payment)",1
+0.6,"A7 Forged VVC",1,"Content filter OR SAVC",1
+0.6,"A8 Payment redirection (stolen key)",1,"Content filter (naive Bayes)",0.40896
+0.6,"A8 Payment redirection (stolen key)",1,"SAVC (VVC + payment)",1
+0.6,"A8 Payment redirection (stolen key)",1,"Content filter OR SAVC",1
+0.6,"B1 Predatory venue that passed vetting",1,"Content filter (naive Bayes)",0.99984
+0.6,"B1 Predatory venue that passed vetting",1,"SAVC (VVC + payment)",0
+0.6,"B1 Predatory venue that passed vetting",1,"Content filter OR SAVC",0.99984
+0.6,"B2 Insider abuse by an authorized representative",1,"Content filter (naive Bayes)",0.00016
+0.6,"B2 Insider abuse by an authorized representative",1,"SAVC (VVC + payment)",0
+0.6,"B2 Insider abuse by an authorized representative",1,"Content filter OR SAVC",0.00016
+0.6,"B3 Channel switch to a personal address",1,"Content filter (naive Bayes)",1
+0.6,"B3 Channel switch to a personal address",1,"SAVC (VVC + payment)",1
+0.6,"B3 Channel switch to a personal address",1,"Content filter OR SAVC",1
+0.6,"B4 Fake verification portal",1,"Content filter (naive Bayes)",0.40736
+0.6,"B4 Fake verification portal",1,"SAVC (VVC + payment)",1
+0.6,"B4 Fake verification portal",1,"Content filter OR SAVC",1
+0.6,"B5 Unregistered venue, no impersonation",1,"Content filter (naive Bayes)",1
+0.6,"B5 Unregistered venue, no impersonation",1,"SAVC (VVC + payment)",1
+0.6,"B5 Unregistered venue, no impersonation",1,"Content filter OR SAVC",1
+1,"Legitimate",0,"Content filter (naive Bayes)",8.30824e-05
+1,"Legitimate",0,"SAVC (VVC + payment)",0
+1,"Legitimate",0,"Content filter OR SAVC",8.30824e-05
+1,"Legitimate (forwarded)",0,"Content filter (naive Bayes)",0
+1,"Legitimate (forwarded)",0,"SAVC (VVC + payment)",0
+1,"Legitimate (forwarded)",0,"Content filter OR SAVC",0
+1,"Legitimate (unregistered)",0,"Content filter (naive Bayes)",0
+1,"Legitimate (unregistered)",0,"SAVC (VVC + payment)",1
+1,"Legitimate (unregistered)",0,"Content filter OR SAVC",1
+1,"A1 Exact-domain spoofing",1,"Content filter (naive Bayes)",0
+1,"A1 Exact-domain spoofing",1,"SAVC (VVC + payment)",1
+1,"A1 Exact-domain spoofing",1,"Content filter OR SAVC",1
+1,"A2 Look-alike venue clone",1,"Content filter (naive Bayes)",0
+1,"A2 Look-alike venue clone",1,"SAVC (VVC + payment)",1
+1,"A2 Look-alike venue clone",1,"Content filter OR SAVC",1
+1,"A3 Compromised mailbox",1,"Content filter (naive Bayes)",0
+1,"A3 Compromised mailbox",1,"SAVC (VVC + payment)",1
+1,"A3 Compromised mailbox",1,"Content filter OR SAVC",1
+1,"A4 Replay to new recipient",1,"Content filter (naive Bayes)",0
+1,"A4 Replay to new recipient",1,"SAVC (VVC + payment)",1
+1,"A4 Replay to new recipient",1,"Content filter OR SAVC",1
+1,"A5 Replay after expiry",1,"Content filter (naive Bayes)",0
+1,"A5 Replay after expiry",1,"SAVC (VVC + payment)",1
+1,"A5 Replay after expiry",1,"Content filter OR SAVC",1
+1,"A6 Content tampering",1,"Content filter (naive Bayes)",0
+1,"A6 Content tampering",1,"SAVC (VVC + payment)",1
+1,"A6 Content tampering",1,"Content filter OR SAVC",1
+1,"A7 Forged VVC",1,"Content filter (naive Bayes)",0.00016
+1,"A7 Forged VVC",1,"SAVC (VVC + payment)",1
+1,"A7 Forged VVC",1,"Content filter OR SAVC",1
+1,"A8 Payment redirection (stolen key)",1,"Content filter (naive Bayes)",0.00032
+1,"A8 Payment redirection (stolen key)",1,"SAVC (VVC + payment)",1
+1,"A8 Payment redirection (stolen key)",1,"Content filter OR SAVC",1
+1,"B1 Predatory venue that passed vetting",1,"Content filter (naive Bayes)",0.99984
+1,"B1 Predatory venue that passed vetting",1,"SAVC (VVC + payment)",0
+1,"B1 Predatory venue that passed vetting",1,"Content filter OR SAVC",0.99984
+1,"B2 Insider abuse by an authorized representative",1,"Content filter (naive Bayes)",0.00016
+1,"B2 Insider abuse by an authorized representative",1,"SAVC (VVC + payment)",0
+1,"B2 Insider abuse by an authorized representative",1,"Content filter OR SAVC",0.00016
+1,"B3 Channel switch to a personal address",1,"Content filter (naive Bayes)",1
+1,"B3 Channel switch to a personal address",1,"SAVC (VVC + payment)",1
+1,"B3 Channel switch to a personal address",1,"Content filter OR SAVC",1
+1,"B4 Fake verification portal",1,"Content filter (naive Bayes)",0.00016
+1,"B4 Fake verification portal",1,"SAVC (VVC + payment)",1
+1,"B4 Fake verification portal",1,"Content filter OR SAVC",1
+1,"B5 Unregistered venue, no impersonation",1,"Content filter (naive Bayes)",1
+1,"B5 Unregistered venue, no impersonation",1,"SAVC (VVC + payment)",1
+1,"B5 Unregistered venue, no impersonation",1,"Content filter OR SAVC",1

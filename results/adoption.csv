@@ -1,0 +1,19 @@
+adoption,policy,detection_all,detection_registered_targets,detection_unregistered_targets,false_rejection
+0.1,"Whitelist + DMARC",0.31316,0.311602,0.313345,0.0307
+0.1,"SAVC strict",1,1,1.000000,0.90028
+0.1,"SAVC phased",0.38302,1,0.313345,0.02848
+0.25,"Whitelist + DMARC",0.31316,0.309486,0.314367,0.0307
+0.25,"SAVC strict",1,1,1.000000,0.75144
+0.25,"SAVC phased",0.48586,1,0.314367,0.02432
+0.5,"Whitelist + DMARC",0.31316,0.314128,0.312192,0.0307
+0.5,"SAVC strict",1,1,1.000000,0.50496
+0.5,"SAVC phased",0.65466,1,0.312192,0.01806
+0.75,"Whitelist + DMARC",0.31316,0.314664,0.308755,0.0307
+0.75,"SAVC strict",1,1,1.000000,0.25428
+0.75,"SAVC phased",0.8263,1,0.308755,0.01162
+0.9,"Whitelist + DMARC",0.31316,0.314839,0.298470,0.0307
+0.9,"SAVC strict",1,1,1.000000,0.10332
+0.9,"SAVC phased",0.92942,1,0.298470,0.00718
+1,"Whitelist + DMARC",0.31316,0.31316,n/a,0.0307
+1,"SAVC strict",1,1,n/a,0.00468
+1,"SAVC phased",1,1,n/a,0.00468

@@ -1,0 +1,151 @@
+mix,prevalence,defense,metric,mean,ci_low,ci_high
+"uniform A1-A8",0.001,"Whitelist + DMARC",recall,0.325,0.199,0.4315
+"uniform A1-A8",0.001,"Whitelist + DMARC",precision,0.0106552,0.00631955,0.0144819
+"uniform A1-A8",0.001,"Whitelist + DMARC",F1,0.0206333,0.0122498,0.0280232
+"uniform A1-A8",0.001,"Whitelist + DMARC",FPR,0.0302643,0.0285956,0.0318488
+"uniform A1-A8",0.001,"Whitelist + DMARC",MCC,0.0541722,0.0303507,0.0747508
+"uniform A1-A8",0.001,"SAVC (VVC + payment)",recall,1,1,1
+"uniform A1-A8",0.001,"SAVC (VVC + payment)",precision,0.167968,0.150365,0.189096
+"uniform A1-A8",0.001,"SAVC (VVC + payment)",F1,0.287471,0.261421,0.318048
+"uniform A1-A8",0.001,"SAVC (VVC + payment)",FPR,0.00498398,0.00429279,0.00565616
+"uniform A1-A8",0.001,"SAVC (VVC + payment)",MCC,0.408599,0.386671,0.433915
+"uniform A1-A8",0.01,"Whitelist + DMARC",recall,0.3122,0.28095,0.33925
+"uniform A1-A8",0.01,"Whitelist + DMARC",precision,0.0944488,0.0851758,0.104516
+"uniform A1-A8",0.01,"Whitelist + DMARC",F1,0.145006,0.130724,0.158924
+"uniform A1-A8",0.01,"Whitelist + DMARC",FPR,0.0302636,0.0286025,0.0318152
+"uniform A1-A8",0.01,"Whitelist + DMARC",MCC,0.156904,0.139544,0.172472
+"uniform A1-A8",0.01,"SAVC (VVC + payment)",recall,1,1,1
+"uniform A1-A8",0.01,"SAVC (VVC + payment)",precision,0.670268,0.640948,0.700796
+"uniform A1-A8",0.01,"SAVC (VVC + payment)",F1,0.802463,0.781191,0.82408
+"uniform A1-A8",0.01,"SAVC (VVC + payment)",FPR,0.00497879,0.00431263,0.00565859
+"uniform A1-A8",0.01,"SAVC (VVC + payment)",MCC,0.816595,0.798323,0.835328
+"uniform A1-A8",0.05,"Whitelist + DMARC",recall,0.31028,0.29933,0.32385
+"uniform A1-A8",0.05,"Whitelist + DMARC",precision,0.350561,0.334644,0.369155
+"uniform A1-A8",0.05,"Whitelist + DMARC",F1,0.329162,0.317489,0.342446
+"uniform A1-A8",0.05,"Whitelist + DMARC",FPR,0.0302705,0.0284595,0.0318958
+"uniform A1-A8",0.05,"Whitelist + DMARC",MCC,0.296731,0.283973,0.311378
+"uniform A1-A8",0.05,"SAVC (VVC + payment)",recall,1,1,1
+"uniform A1-A8",0.05,"SAVC (VVC + payment)",precision,0.913629,0.903147,0.924052
+"uniform A1-A8",0.05,"SAVC (VVC + payment)",F1,0.954856,0.949109,0.960527
+"uniform A1-A8",0.05,"SAVC (VVC + payment)",FPR,0.00497789,0.00432579,0.00564421
+"uniform A1-A8",0.05,"SAVC (VVC + payment)",MCC,0.953453,0.947655,0.959195
+"uniform A1-A8",0.1,"Whitelist + DMARC",recall,0.31114,0.302415,0.323835
+"uniform A1-A8",0.1,"Whitelist + DMARC",precision,0.53336,0.520597,0.550363
+"uniform A1-A8",0.1,"Whitelist + DMARC",F1,0.392984,0.382941,0.405639
+"uniform A1-A8",0.1,"Whitelist + DMARC",FPR,0.0302556,0.0283378,0.0317889
+"uniform A1-A8",0.1,"Whitelist + DMARC",MCC,0.359522,0.348794,0.372377
+"uniform A1-A8",0.1,"SAVC (VVC + payment)",recall,1,1,1
+"uniform A1-A8",0.1,"SAVC (VVC + payment)",precision,0.956984,0.951819,0.962747
+"uniform A1-A8",0.1,"SAVC (VVC + payment)",F1,0.978017,0.975315,0.98102
+"uniform A1-A8",0.1,"SAVC (VVC + payment)",FPR,0.00499556,0.00429944,0.00562444
+"uniform A1-A8",0.1,"SAVC (VVC + payment)",MCC,0.975808,0.972865,0.979085
+"uniform A1-A8",0.5,"Whitelist + DMARC",recall,0.31211,0.305943,0.316791
+"uniform A1-A8",0.5,"Whitelist + DMARC",precision,0.911452,0.907063,0.917554
+"uniform A1-A8",0.5,"Whitelist + DMARC",F1,0.464985,0.457829,0.470497
+"uniform A1-A8",0.5,"Whitelist + DMARC",FPR,0.03032,0.028322,0.031871
+"uniform A1-A8",0.5,"Whitelist + DMARC",MCC,0.374024,0.367893,0.380264
+"uniform A1-A8",0.5,"SAVC (VVC + payment)",recall,1,1,1
+"uniform A1-A8",0.5,"SAVC (VVC + payment)",precision,0.995009,0.994113,0.995844
+"uniform A1-A8",0.5,"SAVC (VVC + payment)",F1,0.997498,0.997048,0.997918
+"uniform A1-A8",0.5,"SAVC (VVC + payment)",FPR,0.005016,0.004173,0.005922
+"uniform A1-A8",0.5,"SAVC (VVC + payment)",MCC,0.994997,0.994095,0.995836
+"impersonation-heavy",0.001,"Whitelist + DMARC",recall,0.679,0.5695,0.76
+"impersonation-heavy",0.001,"Whitelist + DMARC",precision,0.0219754,0.0180642,0.0248087
+"impersonation-heavy",0.001,"Whitelist + DMARC",F1,0.0425718,0.0350174,0.0480486
+"impersonation-heavy",0.001,"Whitelist + DMARC",FPR,0.0302643,0.0285956,0.0318488
+"impersonation-heavy",0.001,"Whitelist + DMARC",MCC,0.118484,0.0974058,0.133905
+"impersonation-heavy",0.001,"SAVC (VVC + payment)",recall,1,1,1
+"impersonation-heavy",0.001,"SAVC (VVC + payment)",precision,0.167968,0.150365,0.189096
+"impersonation-heavy",0.001,"SAVC (VVC + payment)",F1,0.287471,0.261421,0.318048
+"impersonation-heavy",0.001,"SAVC (VVC + payment)",FPR,0.00498398,0.00429279,0.00565616
+"impersonation-heavy",0.001,"SAVC (VVC + payment)",MCC,0.408599,0.386671,0.433915
+"impersonation-heavy",0.01,"Whitelist + DMARC",recall,0.6839,0.65685,0.7121
+"impersonation-heavy",0.01,"Whitelist + DMARC",precision,0.185928,0.176341,0.197123
+"impersonation-heavy",0.01,"Whitelist + DMARC",F1,0.292338,0.278062,0.307366
+"impersonation-heavy",0.01,"Whitelist + DMARC",FPR,0.0302636,0.0286025,0.0318152
+"impersonation-heavy",0.01,"Whitelist + DMARC",MCC,0.345493,0.328912,0.362285
+"impersonation-heavy",0.01,"SAVC (VVC + payment)",recall,1,1,1
+"impersonation-heavy",0.01,"SAVC (VVC + payment)",precision,0.670268,0.640948,0.700796
+"impersonation-heavy",0.01,"SAVC (VVC + payment)",F1,0.802463,0.781191,0.82408
+"impersonation-heavy",0.01,"SAVC (VVC + payment)",FPR,0.00497879,0.00431263,0.00565859
+"impersonation-heavy",0.01,"SAVC (VVC + payment)",MCC,0.816595,0.798323,0.835328
+"impersonation-heavy",0.05,"Whitelist + DMARC",recall,0.68612,0.6639,0.70348
+"impersonation-heavy",0.05,"Whitelist + DMARC",precision,0.544077,0.530881,0.56133
+"impersonation-heavy",0.05,"Whitelist + DMARC",F1,0.60685,0.592815,0.621773
+"impersonation-heavy",0.05,"Whitelist + DMARC",FPR,0.0302705,0.0284595,0.0318958
+"impersonation-heavy",0.05,"Whitelist + DMARC",MCC,0.588067,0.57311,0.603995
+"impersonation-heavy",0.05,"SAVC (VVC + payment)",recall,1,1,1
+"impersonation-heavy",0.05,"SAVC (VVC + payment)",precision,0.913629,0.903147,0.924052
+"impersonation-heavy",0.05,"SAVC (VVC + payment)",F1,0.954856,0.949109,0.960527
+"impersonation-heavy",0.05,"SAVC (VVC + payment)",FPR,0.00497789,0.00432579,0.00564421
+"impersonation-heavy",0.05,"SAVC (VVC + payment)",MCC,0.953453,0.947655,0.959195
+"impersonation-heavy",0.1,"Whitelist + DMARC",recall,0.68785,0.673085,0.697745
+"impersonation-heavy",0.1,"Whitelist + DMARC",precision,0.716439,0.704427,0.730507
+"impersonation-heavy",0.1,"Whitelist + DMARC",F1,0.701831,0.69116,0.710798
+"impersonation-heavy",0.1,"Whitelist + DMARC",FPR,0.0302556,0.0283378,0.0317889
+"impersonation-heavy",0.1,"Whitelist + DMARC",MCC,0.669633,0.657978,0.679938
+"impersonation-heavy",0.1,"SAVC (VVC + payment)",recall,1,1,1
+"impersonation-heavy",0.1,"SAVC (VVC + payment)",precision,0.956984,0.951819,0.962747
+"impersonation-heavy",0.1,"SAVC (VVC + payment)",F1,0.978017,0.975315,0.98102
+"impersonation-heavy",0.1,"SAVC (VVC + payment)",FPR,0.00499556,0.00429944,0.00562444
+"impersonation-heavy",0.1,"SAVC (VVC + payment)",MCC,0.975808,0.972865,0.979085
+"impersonation-heavy",0.5,"Whitelist + DMARC",recall,0.68699,0.683872,0.690833
+"impersonation-heavy",0.5,"Whitelist + DMARC",precision,0.957733,0.955619,0.960428
+"impersonation-heavy",0.5,"Whitelist + DMARC",F1,0.800075,0.797941,0.802844
+"impersonation-heavy",0.5,"Whitelist + DMARC",FPR,0.03032,0.028322,0.031871
+"impersonation-heavy",0.5,"Whitelist + DMARC",MCC,0.684595,0.681323,0.688032
+"impersonation-heavy",0.5,"SAVC (VVC + payment)",recall,1,1,1
+"impersonation-heavy",0.5,"SAVC (VVC + payment)",precision,0.995009,0.994113,0.995844
+"impersonation-heavy",0.5,"SAVC (VVC + payment)",F1,0.997498,0.997048,0.997918
+"impersonation-heavy",0.5,"SAVC (VVC + payment)",FPR,0.005016,0.004173,0.005922
+"impersonation-heavy",0.5,"SAVC (VVC + payment)",MCC,0.994997,0.994095,0.995836
+"with out-of-model",0.001,"Whitelist + DMARC",recall,0.626,0.478,0.7305
+"with out-of-model",0.001,"Whitelist + DMARC",precision,0.0202954,0.0157602,0.0236722
+"with out-of-model",0.001,"Whitelist + DMARC",F1,0.039315,0.030514,0.0457921
+"with out-of-model",0.001,"Whitelist + DMARC",FPR,0.0302643,0.0285956,0.0318488
+"with out-of-model",0.001,"Whitelist + DMARC",MCC,0.108895,0.0825815,0.127014
+"with out-of-model",0.001,"SAVC (VVC + payment)",recall,0.873,0.7895,0.9515
+"with out-of-model",0.001,"SAVC (VVC + payment)",precision,0.149729,0.12531,0.168631
+"with out-of-model",0.001,"SAVC (VVC + payment)",F1,0.255464,0.217024,0.282529
+"with out-of-model",0.001,"SAVC (VVC + payment)",FPR,0.00498398,0.00429279,0.00565616
+"with out-of-model",0.001,"SAVC (VVC + payment)",MCC,0.360145,0.317136,0.386227
+"with out-of-model",0.01,"Whitelist + DMARC",recall,0.634,0.60295,0.6783
+"with out-of-model",0.01,"Whitelist + DMARC",precision,0.174762,0.164613,0.191796
+"with out-of-model",0.01,"Whitelist + DMARC",F1,0.27397,0.259066,0.298913
+"with out-of-model",0.01,"Whitelist + DMARC",FPR,0.0302636,0.0286025,0.0318152
+"with out-of-model",0.01,"Whitelist + DMARC",MCC,0.321253,0.30377,0.349558
+"with out-of-model",0.01,"SAVC (VVC + payment)",recall,0.8716,0.84895,0.8922
+"with out-of-model",0.01,"SAVC (VVC + payment)",precision,0.639207,0.605794,0.674064
+"with out-of-model",0.01,"SAVC (VVC + payment)",F1,0.73741,0.710949,0.765318
+"with out-of-model",0.01,"SAVC (VVC + payment)",FPR,0.00497879,0.00431263,0.00565859
+"with out-of-model",0.01,"SAVC (VVC + payment)",MCC,0.74346,0.718486,0.769875
+"with out-of-model",0.05,"Whitelist + DMARC",recall,0.63278,0.61975,0.64701
+"with out-of-model",0.05,"Whitelist + DMARC",precision,0.523957,0.509325,0.542591
+"with out-of-model",0.05,"Whitelist + DMARC",F1,0.573215,0.560949,0.587978
+"with out-of-model",0.05,"Whitelist + DMARC",FPR,0.0302705,0.0284595,0.0318958
+"with out-of-model",0.05,"Whitelist + DMARC",MCC,0.551271,0.538241,0.566688
+"with out-of-model",0.05,"SAVC (VVC + payment)",recall,0.86908,0.85891,0.87816
+"with out-of-model",0.05,"SAVC (VVC + payment)",precision,0.901896,0.889328,0.913543
+"with out-of-model",0.05,"SAVC (VVC + payment)",F1,0.885166,0.875322,0.892997
+"with out-of-model",0.05,"SAVC (VVC + payment)",FPR,0.00497789,0.00432579,0.00564421
+"with out-of-model",0.05,"SAVC (VVC + payment)",MCC,0.879416,0.868988,0.887638
+"with out-of-model",0.1,"Whitelist + DMARC",recall,0.63205,0.62479,0.64366
+"with out-of-model",0.1,"Whitelist + DMARC",precision,0.69895,0.688108,0.713764
+"with out-of-model",0.1,"Whitelist + DMARC",F1,0.6638,0.656281,0.674484
+"with out-of-model",0.1,"Whitelist + DMARC",FPR,0.0302556,0.0283378,0.0317889
+"with out-of-model",0.1,"Whitelist + DMARC",MCC,0.6295,0.620935,0.64157
+"with out-of-model",0.1,"SAVC (VVC + payment)",recall,0.87021,0.86318,0.876505
+"with out-of-model",0.1,"SAVC (VVC + payment)",precision,0.950881,0.944719,0.957581
+"with out-of-model",0.1,"SAVC (VVC + payment)",F1,0.908753,0.903146,0.913613
+"with out-of-model",0.1,"SAVC (VVC + payment)",FPR,0.00499556,0.00429944,0.00562444
+"with out-of-model",0.1,"SAVC (VVC + payment)",MCC,0.900195,0.893968,0.905669
+"with out-of-model",0.5,"Whitelist + DMARC",recall,0.629982,0.625641,0.63436
+"with out-of-model",0.5,"Whitelist + DMARC",precision,0.954084,0.95189,0.956903
+"with out-of-model",0.5,"Whitelist + DMARC",F1,0.758873,0.755426,0.762083
+"with out-of-model",0.5,"Whitelist + DMARC",FPR,0.03032,0.028322,0.031871
+"with out-of-model",0.5,"Whitelist + DMARC",MCC,0.637578,0.633434,0.641386
+"with out-of-model",0.5,"SAVC (VVC + payment)",recall,0.869168,0.864804,0.872465
+"with out-of-model",0.5,"SAVC (VVC + payment)",precision,0.994262,0.993218,0.995224
+"with out-of-model",0.5,"SAVC (VVC + payment)",F1,0.927515,0.924877,0.929604
+"with out-of-model",0.5,"SAVC (VVC + payment)",FPR,0.005016,0.004173,0.005922
+"with out-of-model",0.5,"SAVC (VVC + payment)",MCC,0.871076,0.866811,0.8745
