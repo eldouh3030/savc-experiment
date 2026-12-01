@@ -2,7 +2,7 @@
 
 Reproducible evaluation code for the paper:
 
-> A. A. Eldouh, "SAVC: A Dual-Mode Trusted Intermediary Framework for Securing Author–Venue Communication against Impersonation in Academic Publishing" (under review).
+> A. A. El-Douh, "SAVC: A Dual-Mode Trusted Intermediary Framework for Securing Author–Venue Communication against Impersonation in Academic Publishing" (under review).
 
 SAVC (Secure Academic Venue Communication) protects authors against journal and conference impersonation by moving trust from email to an independent intermediary. Venues register outgoing messages and attach a Venue Verification Code (VVC). Its authenticator is bound to the recipient, the message content, and an expiry time, and the venue's keys, revocations, and payment accounts are recorded in an append-only ledger.
 
